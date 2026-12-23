@@ -138,6 +138,9 @@ const App = () => {
         <Route path='/coin/:id' element={<CoinDetailsPage />} />
         <Route path='*' element={<NoteFoundPage />} />
       </Routes>
+      <footer style={{ textAlign: "center", padding: "1.5rem", fontSize: "0.875rem" }}>
+        Built by <a href="https://www.niranjanvs.in">Niranjan V S</a>
+      </footer>
     </>
   );
 };

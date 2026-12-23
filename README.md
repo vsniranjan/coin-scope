@@ -199,7 +199,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-**Niranjan V S**  
+**[Niranjan V S](https://www.niranjanvs.in)**  
 GitHub: [@vsniranjan](https://github.com/vsniranjan)
 
 ---
